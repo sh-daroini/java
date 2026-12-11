@@ -3,6 +3,43 @@ public class StringMethod {
         String str = "Hello, World!";
         System.out.println("Original String: " + str);
 
+        int index = str.indexOf("World");
+        System.out.println("Index of 'World': " + index);
+
+        char charAtIndex = str.charAt(7);
+        System.out.println("Character at index 7: " + charAtIndex);
+
+        int lastIndex = str.lastIndexOf("o");
+        System.out.println("Last index of 'o': " + lastIndex);
+
+        // isEmpty
+        boolean isEmpty = str.isEmpty();
+        if (isEmpty) {
+            System.out.println("The string is empty.");
+        } else {
+            System.out.println("The string is not empty.");
+        }
+
+        // contains
+        boolean containsHello = str.contains("Hello");
+        if (containsHello) {
+            System.out.println("The string contains 'Hello'.");
+        } else {
+            System.out.println("The string does not contain 'Hello'.");
+        }
+
+        // equals
+        String anotherStr = "Hello, World!";
+        if (str.equals(anotherStr)) {
+            System.out.println("The strings are equal.");
+        } else {
+            System.out.println("The strings are not equal.");
+        }
+
+        // replace character
+        String replacedCharStr = str.replace('o', 'a');
+        System.out.println("String after replacing 'o' with 'a': " + replacedCharStr);
+
         // Length of the string
         int length = str.length();
         System.out.println("Length: " + length);
@@ -22,6 +59,11 @@ public class StringMethod {
         // Replace a substring
         String replacedStr = str.replace("World", "Java");
         System.out.println("Replaced String: " + replacedStr);
+
+        // substring
+        String email = "yahya@example.com";
+        String domain = email.substring(email.indexOf("@") + 1);
+        System.out.println("Domain: " + domain);
 
         // Split the string
         String[] splitStr = str.split(", ");
