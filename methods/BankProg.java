@@ -33,7 +33,7 @@ public class BankProg {
             switch (choice) {
                 case 1 -> showBalance(balance);
                 case 2 -> balance += deposit();
-                case 3 -> balance -= withdraw();
+                case 3 -> balance -= withdraw(balance);
                 case 4 -> isRunning = false;
                 default -> System.out.println("Invalid choice.");
             }
@@ -67,14 +67,14 @@ public class BankProg {
         }
     }
 
-    static double withdraw() {
+    static double withdraw(double balance) {
         System.out.print("What is the amount: ");
         double amount = scan.nextDouble();
 
         if (amount < 0) {
             System.out.print("Amount can't ne negative.");
             return 0;
-        } else if (amount > 0) {
+        } else if (amount > balance) {
             System.out.print("Insufficient funds.");
             return 0;
         } else {
