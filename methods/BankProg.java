@@ -72,7 +72,10 @@ public class BankProg {
         double amount = scan.nextDouble();
 
         if (amount < 0) {
-            System.out.print("Amunt can't ne negative.");
+            System.out.print("Amount can't ne negative.");
+            return 0;
+        } else if (amount > 0) {
+            System.out.print("Insufficient funds.");
             return 0;
         } else {
             System.out.print("Withdraw successfull.");

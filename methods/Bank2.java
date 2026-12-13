@@ -54,15 +54,19 @@ public class Bank2 {
         }
     }
 
-    static void withdraw() {
+    static double withdraw() {
         System.out.print("What is the amount: ");
         double amount = scan.nextDouble();
 
         if (amount < 0) {
-            System.out.println("Amount can't be negative.");
+            System.out.print("Amount can't ne negative.");
+            return 0;
+        } else if (amount > 0) {
+            System.out.print("Insufficient funds.");
+            return 0;
         } else {
-            balance -= amount;
-            System.out.println("Withdraw successfull");
+            System.out.print("Withdraw successfull.");
+            return amount;
         }
     }
 }
